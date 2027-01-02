@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.36.4](https://github.com/mvanhorn/cli-printing-press/compare/v4.36.3...v4.36.4) (2027-01-02)
+
+
+### Bug Fixes
+
+* **golden:** normalize copyright year in golden verification so year rollovers never break CI ([f2c04f7](https://github.com/mvanhorn/cli-printing-press/commit/f2c04f75055b7e6f4e03d2b8dc8f09f8fd6571d0))
+
 ## [4.36.3](https://github.com/mvanhorn/cli-printing-press/compare/v4.36.2...v4.36.3) (2027-01-02)
 
 
